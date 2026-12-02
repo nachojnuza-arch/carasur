@@ -35,7 +35,7 @@ export const Hero: React.FC<HeroProps> = ({
           </div>
 
           <div className="lg:col-span-4">
-            <p className="text-xs sm:text-[13px] text-[#555452] font-sans leading-relaxed border-l border-[#e5e4e0] pl-4">
+            <p className="text-xs sm:text-[13px] text-[#555452] font-sans leading-relaxed border-l border-[#e5e4e0] pl-4 whitespace-pre-line">
               {content.hero.description}
             </p>
           </div>
@@ -141,7 +141,7 @@ export const Hero: React.FC<HeroProps> = ({
       <div className="py-10 border-t border-b border-[#e5e4e0] my-8">
         <div className="max-w-3xl mx-auto text-center space-y-3">
           <blockquote className="font-serif italic text-2xl sm:text-3xl text-[#111111] leading-relaxed">
-            «Pensar, producir y narrar desde el sur: donde la imagen y el texto se encuentran para interpelar el presente.»
+            «Una mirada desde el sur para construir identidad»
           </blockquote>
           <cite className="block text-xs font-mono uppercase tracking-[0.08em] text-[#8c8a85] not-italic">
             — Cara Sur Productora

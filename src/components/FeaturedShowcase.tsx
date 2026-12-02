@@ -162,7 +162,7 @@ export const FeaturedShowcase: React.FC<FeaturedShowcaseProps> = ({
                     Autoría: <span className="font-bold">{featuredEditorial.author}</span>
                   </p>
                 )}
-                <p className="text-xs sm:text-[13px] text-[#555452] font-sans leading-relaxed pt-1 line-clamp-3">
+                <p className="text-xs sm:text-[13px] text-[#555452] font-sans leading-relaxed pt-1 line-clamp-3 whitespace-pre-line">
                   {featuredEditorial.description}
                 </p>
               </div>
@@ -269,7 +269,7 @@ export const FeaturedShowcase: React.FC<FeaturedShowcaseProps> = ({
                     {featuredAudiovisual.subtitle}
                   </p>
                 )}
-                <p className="text-xs sm:text-[13px] text-[#555452] font-sans leading-relaxed pt-1 line-clamp-3">
+                <p className="text-xs sm:text-[13px] text-[#555452] font-sans leading-relaxed pt-1 line-clamp-3 whitespace-pre-line">
                   {featuredAudiovisual.description}
                 </p>
               </div>
@@ -383,7 +383,7 @@ export const FeaturedShowcase: React.FC<FeaturedShowcaseProps> = ({
                       Invitado/a: <span className="font-bold">{featuredPensarLaEpocaEpisode.guest}</span>
                     </p>
                   )}
-                  <p className="text-xs sm:text-[13px] text-[#555452] font-sans leading-relaxed pt-1 line-clamp-3">
+                  <p className="text-xs sm:text-[13px] text-[#555452] font-sans leading-relaxed pt-1 line-clamp-3 whitespace-pre-line">
                     {featuredPensarLaEpocaEpisode.description}
                   </p>
                 </div>

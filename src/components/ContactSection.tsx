@@ -31,7 +31,7 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ content }) => {
         <h2 className="font-serif italic text-3xl sm:text-5xl text-[#111111] font-normal leading-tight">
           {contacto.title}
         </h2>
-        <p className="mt-3 text-sm text-[#555452] font-sans max-w-3xl leading-relaxed">
+        <p className="mt-3 text-sm text-[#555452] font-sans max-w-3xl leading-relaxed whitespace-pre-line">
           {contacto.description}
         </p>
       </div>

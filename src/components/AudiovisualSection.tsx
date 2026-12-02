@@ -44,7 +44,7 @@ export const AudiovisualSection: React.FC<AudiovisualSectionProps> = ({
             {av.subtitle}
           </p>
         )}
-        <p className="mt-3 text-sm text-[#555452] font-sans max-w-3xl leading-relaxed">
+        <p className="mt-3 text-sm text-[#555452] font-sans max-w-3xl leading-relaxed whitespace-pre-line">
           {av.description}
         </p>
       </div>
@@ -116,7 +116,7 @@ export const AudiovisualSection: React.FC<AudiovisualSectionProps> = ({
                   {proj.title}
                 </h3>
 
-                <p className="text-xs sm:text-[13px] text-[#555452] font-sans leading-relaxed mb-4 line-clamp-3">
+                <p className="text-xs sm:text-[13px] text-[#555452] font-sans leading-relaxed mb-4 line-clamp-3 whitespace-pre-line">
                   {proj.description}
                 </p>
 
@@ -240,7 +240,7 @@ export const AudiovisualSection: React.FC<AudiovisualSectionProps> = ({
               </h3>
             </div>
 
-            <p className="text-sm text-[#555452] font-sans leading-relaxed">
+            <p className="text-sm text-[#555452] font-sans leading-relaxed whitespace-pre-line">
               {selectedFilm.description}
             </p>
 

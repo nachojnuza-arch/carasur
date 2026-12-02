@@ -128,7 +128,7 @@ export const EditorialSection: React.FC<EditorialSectionProps> = ({
             {editorial.subtitle}
           </p>
         )}
-        <p className="mt-3 text-sm text-[#555452] font-sans max-w-3xl leading-relaxed">
+        <p className="mt-3 text-sm text-[#555452] font-sans max-w-3xl leading-relaxed whitespace-pre-line">
           {editorial.description}
         </p>
       </div>
@@ -203,7 +203,7 @@ export const EditorialSection: React.FC<EditorialSectionProps> = ({
                 </p>
               )}
 
-              <p className="text-xs sm:text-[13px] text-[#555452] font-sans leading-relaxed mb-4 line-clamp-3">
+              <p className="text-xs sm:text-[13px] text-[#555452] font-sans leading-relaxed mb-4 line-clamp-3 whitespace-pre-line">
                 {proj.description}
               </p>
 
@@ -322,7 +322,7 @@ export const EditorialSection: React.FC<EditorialSectionProps> = ({
                 <span className="text-[10px] font-mono uppercase tracking-widest text-[#8c8a85] block mb-1">
                   SÍNTESIS EDITORIAL
                 </span>
-                <p className="text-sm font-sans text-[#555452] leading-relaxed">
+                <p className="text-sm font-sans text-[#555452] leading-relaxed whitespace-pre-line">
                   {selectedProject.description}
                 </p>
               </div>

@@ -48,7 +48,19 @@
     "title": "Audiovisual",
     "subtitle": "Cine, documentales y proyectos en desarrollo",
     "description": "Producción cinematográfica y documental enfocada en narrativas de autor, investigaciones de archivo y registros territoriales.",
-    "projects": []
+    "projects": [
+      {
+        "id": "av-1796246983322",
+        "title": " Mujeres y disidencias del Folklore en Estudio 71",
+        "description": "Mujeres y disidencias del folklore platense presenta parte de su show.\n\nProducido por CaraSur\n \nEste contenido es posible gracias a su apoyo. \nAlias: carasurproductora\nCBU: 0000003100097597706248\n\nCompartilo si te gustó\nSeguinos en\nwww.facebook.com/Carasurproducciones/\n\ninstagram: @pensar_la_epoca\n",
+        "youtubeUrl": "https://www.youtube.com/watch?v=UFJGTfegQrg",
+        "year": 2026,
+        "category": "Vociferar",
+        "tags": [
+          "Cine"
+        ]
+      }
+    ]
   },
   "pensarLaEpoca": {
     "title": "Pensar la Época",
