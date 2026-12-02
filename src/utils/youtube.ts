@@ -18,8 +18,9 @@ export function extractYouTubeId(url: string): string | null {
 export function getYouTubeEmbedUrl(url: string): string | null {
   const id = extractYouTubeId(url);
   if (!id) return null;
-  // Use privacy-friendly youtube-nocookie.com
-  return `https://www.youtube-nocookie.com/embed/${id}?rel=0&modestbranding=1`;
+  // Use privacy-friendly youtube-nocookie.com.
+  // vq=hd1080 is a quality hint (YouTube may override it based on bandwidth/size).
+  return `https://www.youtube-nocookie.com/embed/${id}?rel=0&modestbranding=1&playsinline=1&vq=hd1080`;
 }
 
 export function getYouTubeThumbnail(url: string): string | null {
